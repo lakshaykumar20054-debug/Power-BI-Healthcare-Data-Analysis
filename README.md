@@ -1,28 +1,12 @@
-# Healthcare Data Analysis
+# Healthcare Visits & Operations Analytics (Power BI)
 
-**Tool:** Power BI
+## Dataset source
+Synthea synthetic health records: https://synthetichealth.github.io/synthea/
 
-## Overview
-Analyze patient visits, department workload, admission patterns, length of stay and billing trends with synthetic data.
+Synthea creates synthetic patient records, not actual hospital or patient data. Remove direct identifiers before publishing.
 
-## Dataset
-`healthcare_visits.csv` contains 24 synthetic sample records and fields: Visit_ID, Visit_Date, Patient_Age, Gender, Department, Visit_Type, Length_Of_Stay_Days, Bill_Amount, Outcome.
+## Project workflow
+See the reproducible analysis artifact in project_artifacts/Healthcare_Operations_Measures.dax. Download the source dataset from the provider before running/importing it. Keep the original source citation and license with any derived work.
 
-No real personal, financial-account or patient information is used.
-
-## Workflow
-1. Import the CSV and validate data types.
-2. Check duplicates, missing values and outliers.
-3. Create measures and grouped summaries.
-4. Build charts and document actionable insights.
-
-Open [index.html](index.html) for the responsive HTML/CSS project preview.
-
-Author: Lakshay Kumar · https://github.com/lakshaykumar20054-debug
-
-
-## Power Query setup
-A reusable Power Query M script is included at [PowerQuery/TransformData.pq](PowerQuery/TransformData.pq). In Power BI Desktop, choose **Home → New Source → Blank Query → Advanced Editor**, paste the script, and select **Done**. The query reads the sample CSV from this public GitHub repository and applies basic text cleanup and data types. Refresh requires an internet connection.
-
-## Report file status
-This repository contains the sample data, reusable query, and project guidance. The HTML/CSS page is a portfolio preview, not an interactive Power BI report. A native PBIX report still needs to be assembled and saved in Power BI Desktop using the included assets.
+## Current delivery status
+The README and project artifact are being added to this repository. Binary workbook/dashboard files and verified screenshots are not claimed as complete unless they are present in the repository.
