@@ -1,10 +1,18 @@
-// Starter measures; rename columns to match the Synthea export you download.
-Encounter Count = DISTINCTCOUNT(Encounters[Id])
-Unique Patients = DISTINCTCOUNT(Encounters[Patient])
-Average Billed Amount = DIVIDE(SUM(Encounters[TotalClaimCost]), [Encounter Count], 0)
+// NHS England A&E monthly dataset — rename columns to match the official CSV/XLS export.
+// Suggested fact table name: AE
+Total Attendances = SUM(AE[Attendances])
+Emergency Admissions = SUM(AE[Admissions])
+Four Hour Breaches = SUM(AE[Breaches])
+Four Hour Breach Rate = DIVIDE([Four Hour Breaches], [Total Attendances], 0)
+Admission Rate = DIVIDE([Emergency Admissions], [Total Attendances], 0)
+Average Monthly Attendances = AVERAGEX(VALUES(AE[Period]), [Total Attendances])
+Provider Count = DISTINCTCOUNT(AE[Org_Code])
 
-// Only add the following if the chosen export contains this field:
-// Average Length of Stay = AVERAGE(Encounters[LengthOfStayDays])
-
-// Pages: Operations Overview, Department Workload, Patient Demographics, Visit Outcomes.
-// Validate the export schema first; Synthea modules may expose different fields.
+// Suggested report pages:
+// 1. National Overview: attendances, admissions, breach rate.
+// 2. Monthly Trends: attendance and breach trend by Period.
+// 3. Provider Comparison: attendances and breaches by Org_Code.
+// 4. Department Type: compare provider/type categories where available.
+//
+// Data notes: official NHS England statistics; monthly releases can be provisional.
+// Review source notes before comparing periods.
