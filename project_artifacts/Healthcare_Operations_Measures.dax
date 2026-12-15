@@ -1,0 +1,10 @@
+// Starter measures; rename columns to match the Synthea export you download.
+Encounter Count = DISTINCTCOUNT(Encounters[Id])
+Unique Patients = DISTINCTCOUNT(Encounters[Patient])
+Average Billed Amount = DIVIDE(SUM(Encounters[TotalClaimCost]), [Encounter Count], 0)
+
+// Only add the following if the chosen export contains this field:
+// Average Length of Stay = AVERAGE(Encounters[LengthOfStayDays])
+
+// Pages: Operations Overview, Department Workload, Patient Demographics, Visit Outcomes.
+// Validate the export schema first; Synthea modules may expose different fields.
