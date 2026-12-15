@@ -1,12 +1,11 @@
 # Healthcare Visits & Operations Analytics (Power BI)
 
-## Dataset source
-Synthea synthetic health records: https://synthetichealth.github.io/synthea/
+**Tools:** Power BI Desktop, Power Query and DAX.
 
-Synthea creates synthetic patient records, not actual hospital or patient data. Remove direct identifiers before publishing.
+**Dataset:** Synthea synthetic health records: https://synthetichealth.github.io/synthea/. Synthea generates synthetic patient records, not actual hospital or patient data.
 
-## Project workflow
-See the reproducible analysis artifact in project_artifacts/Healthcare_Operations_Measures.dax. Download the source dataset from the provider before running/importing it. Keep the original source citation and license with any derived work.
+**Objective:** Analyze visit volume, department workload, encounter type, length of stay and billing patterns. Validate the selected export's columns before creating measures.
 
-## Current delivery status
-The README and project artifact are being added to this repository. Binary workbook/dashboard files and verified screenshots are not claimed as complete unless they are present in the repository.
+**DAX:** See project_artifacts/Healthcare_Operations_Measures.dax.
+
+**Status:** Starter measures and report plan are added. A finished PBIX and verified screenshots are not yet included.
