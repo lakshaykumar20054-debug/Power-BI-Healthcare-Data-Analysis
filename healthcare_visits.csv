@@ -1,0 +1,25 @@
+Visit_ID,Visit_Date,Patient_Age,Gender,Department,Visit_Type,Length_Of_Stay_Days,Bill_Amount,Outcome
+V3001,2026-01-01,18,Male,General Medicine,Inpatient,1,800,Discharged
+V3002,2026-02-02,27,Female,Cardiology,Outpatient,0,1263,Follow-up
+V3003,2026-03-03,36,Male,Orthopedics,Outpatient,0,1726,Admitted
+V3004,2026-04-04,45,Female,Pediatrics,Inpatient,4,2189,Discharged
+V3005,2026-05-05,54,Male,General Medicine,Outpatient,0,2652,Follow-up
+V3006,2026-06-06,63,Female,Cardiology,Outpatient,0,3115,Admitted
+V3007,2026-07-07,72,Male,Orthopedics,Inpatient,7,3578,Discharged
+V3008,2026-08-08,81,Female,Pediatrics,Outpatient,0,4041,Follow-up
+V3009,2026-09-09,20,Male,General Medicine,Outpatient,0,4504,Admitted
+V3010,2026-10-10,29,Female,Cardiology,Inpatient,2,4967,Discharged
+V3011,2026-11-11,38,Male,Orthopedics,Outpatient,0,5430,Follow-up
+V3012,2026-12-12,47,Female,Pediatrics,Outpatient,0,5893,Admitted
+V3013,2026-01-13,56,Male,General Medicine,Inpatient,5,6356,Discharged
+V3014,2026-02-14,65,Female,Cardiology,Outpatient,0,6819,Follow-up
+V3015,2026-03-15,74,Male,Orthopedics,Outpatient,0,7282,Admitted
+V3016,2026-04-16,83,Female,Pediatrics,Inpatient,8,7745,Discharged
+V3017,2026-05-17,22,Male,General Medicine,Outpatient,0,8208,Follow-up
+V3018,2026-06-18,31,Female,Cardiology,Outpatient,0,8671,Admitted
+V3019,2026-07-19,40,Male,Orthopedics,Inpatient,3,9134,Discharged
+V3020,2026-08-20,49,Female,Pediatrics,Outpatient,0,9597,Follow-up
+V3021,2026-09-21,58,Male,General Medicine,Outpatient,0,10060,Admitted
+V3022,2026-10-22,67,Female,Cardiology,Inpatient,6,10523,Discharged
+V3023,2026-11-23,76,Male,Orthopedics,Outpatient,0,10986,Follow-up
+V3024,2026-12-24,85,Female,Pediatrics,Outpatient,0,11449,Admitted
