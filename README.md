@@ -1,11 +1,11 @@
-# Healthcare Visits & Operations Analytics (Power BI)
+# NHS A&E Operations Analytics (Power BI)
 
 **Tools:** Power BI Desktop, Power Query and DAX.
 
-**Dataset:** Synthea synthetic health records: https://synthetichealth.github.io/synthea/. Synthea generates synthetic patient records, not actual hospital or patient data.
+**Genuine dataset:** NHS England A&E Attendances and Emergency Admissions official statistics: https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/ . The monthly series reports attendance volumes, four-hour performance and emergency admissions at provider/system level. Data is published under the UK Open Government Licence; check the release notes for provisional estimates and historic methodology.
 
-**Objective:** Analyze visit volume, department workload, encounter type, length of stay and billing patterns. Validate the selected export's columns before creating measures.
+**Objective:** Analyze monthly A&E attendance trends, emergency admissions, four-hour breaches, provider-level activity and performance changes.
 
-**DAX:** See project_artifacts/Healthcare_Operations_Measures.dax.
+**DAX:** See project_artifacts/Healthcare_Operations_Measures.dax. Confirm column names against the downloaded NHS workbook/CSV before loading; NHS releases may change layouts.
 
-**Status:** Starter measures and report plan are added. A finished PBIX and verified screenshots are not yet included.
+**Status:** DAX measures and report plan are included. Download the official source data and build the PBIX report; a finished PBIX and verified screenshots are not yet included.
