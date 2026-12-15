@@ -4,7 +4,7 @@
 // The official workbook layout can change; inspect the header/data dictionary first.
 let
     Source = Csv.Document(
-        File.Contents("C:\\REPLACE\\WITH\\REPOSITORY\\data\\Monthly AE.csv"),
+        File.Contents("C:\REPLACE\WITH\REPOSITORY\data\Monthly AE.csv"),
         [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]
     ),
     Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
