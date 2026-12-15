@@ -16,18 +16,7 @@ fy=f"{fy_start}-{str(fy_start+1)[-2:]}"
 root_url="https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/"
 headers={"User-Agent":"Mozilla/5.0 (compatible; data-analysis-project/1.0)"}
 session=requests.Session()
-root=session.get(root_url,headers=headers,timeout=45)
-root.raise_for_status()
-soup=BeautifulSoup(root.text,"html.parser")
-year_page=None
-for a in soup.find_all("a",href=True):
-    label=" ".join(a.get_text(" ",strip=True).split())
-    href=a["href"]
-    if f"ae-attendances-and-emergency-admissions-{fy}" in href:
-        year_page=urljoin(root_url,href)
-        break
-if not year_page:
-    raise RuntimeError(f"Could not locate NHS publication page for financial year {fy} from {root_url}")
+year_page=urljoin(root_url,f"ae-attendances-and-emergency-admissions-{fy}/")
 page=session.get(year_page,headers=headers,timeout=45)
 page.raise_for_status()
 soup=BeautifulSoup(page.text,"html.parser")
