@@ -1,16 +1,23 @@
-# Healthcare Data Analysis — Power BI Build Guide
+# NHS A&E Operations — Power BI Build Guide
 
-Import `healthcare_visits.csv` and name the table `Data`. Load `PowerQuery/TransformData.pq` for type conversion and text cleanup. Create the measures in `measures.dax`.
+## Source data
+Do not use `healthcare_visits.csv` for NHS findings; it is synthetic demo data. Download the latest official monthly A&E CSV/XLS from:
+https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/
+
+Save the downloaded CSV under `data/`. Inspect its headers and release notes before building the model. Use `PowerQuery/LoadNHSMonthlyAE.pq` as a starting point after changing its local file path.
+
+## Model and measures
+Create a fact table named `AE`. Map the official fields to `Period`, `Org_Code`, `Attendances`, `Admissions` and `Breaches` only after confirming the actual field definitions. Some releases provide a percentage metric rather than a raw breach count; do not calculate a breach rate from a percentage as if it were a count.
+
+Use `measures.dax` only after mapping the fields. Create a calendar table related to the period field.
 
 ## Suggested report pages
-1. **Visit Overview:** Visits, Total Billing, Average Bill and Average Length of Stay.
-2. **Department Workload:** Visit counts by Department and Visit_Type.
-3. **Visit Patterns:** Monthly visit trend, length-of-stay distribution and outcome mix.
+1. **National Overview:** total attendances, admissions and four-hour performance.
+2. **Monthly Trends:** attendance and performance trends by period.
+3. **Provider Comparison:** activity and performance by provider, where the source supports it.
 
-## Visuals and slicers
-Use KPI cards, a department bar chart, monthly trend line, visit-type breakdown and slicers for Visit_Date, Department and Visit_Type.
-
-## Validation and responsible use
-Confirm Visit_Date is a date, Patient_Age and Length_Of_Stay_Days are whole numbers, and Bill_Amount is currency. The sample records are synthetic and are only for analytics practice; do not infer clinical quality or make patient-care decisions from this demonstration dataset.
-
-The HTML/CSS page is a portfolio preview. The native PBIX must be created and saved in Power BI Desktop.
+## Data-quality notes
+- The monthly series before June 2015 contains estimates derived from weekly totals.
+- Check provisional/final status and missing-provider notes in each release.
+- This is operational statistics, not patient-level clinical data.
+- The repository's `healthcare_visits.csv` is a synthetic demonstration file only.
