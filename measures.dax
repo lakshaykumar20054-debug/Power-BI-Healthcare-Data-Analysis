@@ -1,0 +1,2 @@
+Total Records = COUNTROWS(Data)
+Unique IDs = DISTINCTCOUNT(Data[Visit_ID])
