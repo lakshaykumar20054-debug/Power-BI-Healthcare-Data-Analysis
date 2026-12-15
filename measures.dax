@@ -1,2 +1,4 @@
-Total Records = COUNTROWS(Data)
-Unique IDs = DISTINCTCOUNT(Data[Visit_ID])
+Visits = DISTINCTCOUNT(Data[Visit_ID])
+Total Billing = SUM(Data[Bill_Amount])
+Average Bill = AVERAGE(Data[Bill_Amount])
+Average Length of Stay = AVERAGE(Data[Length_Of_Stay_Days])
